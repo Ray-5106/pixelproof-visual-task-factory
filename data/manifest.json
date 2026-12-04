@@ -1,0 +1,103 @@
+{
+  "version": "1.0",
+  "seed": 7,
+  "per_cell": 6,
+  "variants": 4,
+  "families": [
+    "bar_chart",
+    "line_chart",
+    "pie_chart",
+    "count_shapes",
+    "spatial",
+    "table",
+    "clock",
+    "grid"
+  ],
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "n_tasks": 576,
+  "n_scenes": 144,
+  "pixel_check_failures": 1,
+  "yesno_balance_redraws": 32,
+  "rejections": [
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: a bar ends too close to the dashed line",
+      "count": 1
+    },
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: the two bars are too close",
+      "count": 1
+    },
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: top two bars too close",
+      "count": 1
+    },
+    {
+      "family": "clock",
+      "reason": "ambiguity gate: hands overlap",
+      "count": 3
+    },
+    {
+      "family": "clock",
+      "reason": "same scene as an earlier item",
+      "count": 2
+    },
+    {
+      "family": "count_shapes",
+      "reason": "no clean minimal edit for this scene",
+      "count": 1
+    },
+    {
+      "family": "grid",
+      "reason": "ambiguity gate: no clear most common colour",
+      "count": 4
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: peak not clear",
+      "count": 11
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: series too close at that point",
+      "count": 3
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: start and end too close",
+      "count": 14
+    },
+    {
+      "family": "line_chart",
+      "reason": "pixel check disagreed (base)",
+      "count": 1
+    },
+    {
+      "family": "pie_chart",
+      "reason": "ambiguity gate: slices too close",
+      "count": 2
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: an object sits almost directly above or below",
+      "count": 7
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: objects nearly aligned",
+      "count": 3
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: two objects almost equally close",
+      "count": 6
+    }
+  ],
+  "seconds": 19.3
+}

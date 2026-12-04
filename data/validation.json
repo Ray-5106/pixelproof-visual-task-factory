@@ -1,0 +1,175 @@
+{
+  "n_tasks": 576,
+  "n_scenes": 144,
+  "repeatability": {
+    "identical": 576,
+    "total": 576,
+    "rate": 1.0
+  },
+  "verifier_mutation_test": {
+    "bar_chart": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "line_chart": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "pie_chart": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "count_shapes": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "spatial": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "clock": {
+      "wrong_answers": 54,
+      "rejected": 54
+    },
+    "grid": {
+      "wrong_answers": 54,
+      "rejected": 54
+    }
+  },
+  "answer_checker": {
+    "tasks": 576,
+    "right_answers_accepted": 576,
+    "wrong_answers_rejected": 576
+  },
+  "balance": {
+    "yes_share": 0.56,
+    "yesno_items": 27,
+    "label_items": 42,
+    "answer_listed_first": 12,
+    "answer_listed_last": 12,
+    "expected_first_if_random": 10.1,
+    "int_answers": {
+      "min": 0,
+      "max": 15,
+      "distinct": 13
+    }
+  },
+  "uniqueness": {
+    "duplicate_images": 0,
+    "duplicate_scenes": 0,
+    "distinct_answers_per_question_type": 4.4
+  },
+  "contrast_pairs": {
+    "pairs": 144,
+    "answer_changed": 144
+  },
+  "coverage": {
+    "families": 8,
+    "question_types": 25,
+    "by_question_type": {
+      "bar_chart/compare": 3,
+      "bar_chart/count_above": 3,
+      "bar_chart/shortest": 3,
+      "bar_chart/tallest": 6,
+      "bar_chart/value_of": 3,
+      "clock/time": 18,
+      "count_shapes/count_colour": 6,
+      "count_shapes/count_shape": 6,
+      "count_shapes/count_target": 6,
+      "grid/count_colour": 6,
+      "grid/count_in_row": 6,
+      "grid/most_common": 6,
+      "line_chart/ends_higher": 6,
+      "line_chart/highest_at": 6,
+      "line_chart/peak_of": 6,
+      "pie_chart/compare": 6,
+      "pie_chart/largest": 6,
+      "pie_chart/percent_of": 6,
+      "spatial/above": 6,
+      "spatial/count_left": 3,
+      "spatial/left_of": 6,
+      "spatial/nearest": 3,
+      "table/argmax_col": 6,
+      "table/cell": 6,
+      "table/row_sum": 6
+    }
+  },
+  "rejections": [
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: a bar ends too close to the dashed line",
+      "count": 1
+    },
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: the two bars are too close",
+      "count": 1
+    },
+    {
+      "family": "bar_chart",
+      "reason": "ambiguity gate: top two bars too close",
+      "count": 1
+    },
+    {
+      "family": "clock",
+      "reason": "ambiguity gate: hands overlap",
+      "count": 3
+    },
+    {
+      "family": "clock",
+      "reason": "same scene as an earlier item",
+      "count": 2
+    },
+    {
+      "family": "count_shapes",
+      "reason": "no clean minimal edit for this scene",
+      "count": 1
+    },
+    {
+      "family": "grid",
+      "reason": "ambiguity gate: no clear most common colour",
+      "count": 4
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: peak not clear",
+      "count": 11
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: series too close at that point",
+      "count": 3
+    },
+    {
+      "family": "line_chart",
+      "reason": "ambiguity gate: start and end too close",
+      "count": 14
+    },
+    {
+      "family": "line_chart",
+      "reason": "pixel check disagreed (base)",
+      "count": 1
+    },
+    {
+      "family": "pie_chart",
+      "reason": "ambiguity gate: slices too close",
+      "count": 2
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: an object sits almost directly above or below",
+      "count": 7
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: objects nearly aligned",
+      "count": 3
+    },
+    {
+      "family": "spatial",
+      "reason": "ambiguity gate: two objects almost equally close",
+      "count": 6
+    }
+  ],
+  "pixel_check_failures_during_generation": 1
+}
