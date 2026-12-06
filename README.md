@@ -4,6 +4,8 @@ Innodata AI Hackathon 2026, Challenge 02 (Visual Task Factory). Team Phoenix Hor
 
 PixelProof is a reusable system that generates visual questions with answers that are known by construction, checks every answer a second time from the rendered pixels, and then measures how well multimodal AI models actually read images.
 
+**Demo video (2 min 46 s):** [docs/PixelProof_Demo.mp4](docs/PixelProof_Demo.mp4)
+
 ## What it does
 
 1. **Generates** 8 families of visual tasks: bar charts, line charts, pie charts, counting shapes, spatial relations, tables, analogue clocks and coloured grids. There are 25 question types in total, each at 3 difficulty levels.
