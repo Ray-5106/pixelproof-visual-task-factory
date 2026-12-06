@@ -3,7 +3,7 @@
   oracle            returns the true answer (sanity check: must score 100%)
   random            a random guess of the right type (the floor any model must beat)
   ollama:<name>     a local vision model through Ollama, e.g. ollama:qwen2.5vl:3b
-  gemini:<name>     Google Gemini through the API, e.g. gemini:gemini-2.5-flash
+  gemini:<name>     Google Gemini through the API, e.g. gemini:gemini-3.5-flash-lite
                     (needs the GEMINI_API_KEY environment variable)
 """
 import base64

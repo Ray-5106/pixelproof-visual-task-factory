@@ -44,7 +44,7 @@ python -m pixelproof eval --data data --model ollama:qwen2.5vl:3b
 ```
 set GEMINI_API_KEY=your-key            (Windows)
 export GEMINI_API_KEY=your-key         (macOS or Linux)
-python -m pixelproof eval --data data --model gemini:gemini-2.5-flash
+python -m pixelproof eval --data data --model gemini:gemini-3.5-flash-lite
 ```
 
 On Windows you can instead double-click `run_ollama.bat` or `run_gemini.bat`.

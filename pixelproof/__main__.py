@@ -3,7 +3,7 @@
   all       generate + validate + score the oracle and random baselines + build the report
   generate  make the task set
   validate  write validation.json (repeatability, verifier power, balance, uniqueness)
-  eval      score one model, e.g. --model ollama:qwen2.5vl:3b or --model gemini:gemini-2.5-flash
+  eval      score one model, e.g. --model ollama:qwen2.5vl:3b or --model gemini:gemini-3.5-flash-lite
   report    rebuild report.html from everything in the data folder
 """
 import argparse
